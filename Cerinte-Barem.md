@@ -29,7 +29,7 @@
     ```
     
  - [x] Bug reporting
-   - Trimitere detalii eroare de pe backend (prin clasa [errors.py](https://github.com/UnibucPerformance/LiveEvents-Flask/blob/main/errors.py).
+   - Trimitere detalii eroare de pe backend prin clasa [errors.py](https://github.com/UnibucPerformance/LiveEvents-Flask/blob/main/errors.py).
    - Afișare erori pe frontend (după fiecare request trimis) în clasa [network.py](https://github.com/UnibucPerformance/LiveEvents-Flutter/blob/main/lib/utils/network.dart).
  - [x] Folosirea unui build tool:
     - Pentru rularea aplicației am folosit build tool-ul **flutter** (comandă: ```flutter run```).
