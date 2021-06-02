@@ -1,4 +1,4 @@
- - [x] [User Stories](https://github.com/UnibucPerformance/LiveEvents-Flutter/wiki/User-Stories)
+ - [x] [User Stories](https://github.com/UnibucPerformance/LiveEvents-Description/wiki/User-Stories)
  - [x] Backlog creation:
    - [Backlog frontend](https://github.com/UnibucPerformance/LiveEvents-Flutter/projects/2)
    - [Backlog backend](https://github.com/UnibucPerformance/LiveEvents-Flask/projects/1)
