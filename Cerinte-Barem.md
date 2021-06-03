@@ -15,17 +15,8 @@
      - Testare Update location
 
     ```
-    ➜  LiveEvents git:(main) ✗ flutter test test/unit_testing.dart
-   00:05 +0 -1: LiveEvents Add Events [E]                                         
-     Expected: <true>
-       Actual: <Instance of 'NetworkError'>
-     Cannot delete event
-
-     package:test_api                                   expect
-     package:flutter_test/src/widget_tester.dart 441:3  expect
-     test/unit_testing.dart 47:7                        main.<fn>.<fn>
-
-   00:11 +3 -1: Some tests failed.       
+    ➜  LiveEvents-Flutter git:(main) ✗ flutter test test/unit_testing.dart
+       00:23 +6: All tests passed!           
     ```
     
  - [x] Bug reporting
