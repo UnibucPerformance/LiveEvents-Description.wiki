@@ -1,2 +1,19 @@
- - Review 1
- - Review 2
+ - Review 1 (student la medicina dentara, Bucuresti, anul 1) : a considerat ca ideea este buna, el venind in Bucuresti fizic la facultate, dar neavand interactiuni prea mari cu multa lume, fiind o perioada grea de creat conexiuni si de planificat activitati; a spus ca ar folosi aplicatia, dar ar continua cu ea, doar daca ar fi populata de mai multi oameni, ca sa aiba sens
+
+ - Review 2 (software engineer Google Zurich) : i-a placut ideea si a zis ca e un segment care nu e targetat inca foarte bine; problemele cele mai mari a spus ca ar fi cum aducem oameni pe platforma dintr-odata; daca ar folosi aplicatia, ar vrea sa fie utilizabila in mai multe tari, deci i-am explicat ca depinde de network si de oamenii de pe platforma raspandirea pe tari
+
+ - Review 3 (student medicina Craiova, anul 1) : nu a vazut foarte mult sens aplicatie, pentru ca nu merge des la event-uri si are un cerc restrans de prieteni cu care comunica mereu planurile
+
+ - Review 4 (student academia de sub-ofiteri) : crede ca ideea e buna, dar spune ca seamana cu facebook events si ca trebuie sa avem un diferentiator ca sa nu avem o platforma goala si fara sens; a mai spus ca daca am viraliza ceva provocare ca niste event-uri de onboarding, ar fi si mai bine (ex: eventul standard sa se duce pana in bucuresti in parcul X; treasure hunt de locatii ca la pokemoni)
+
+ - Review 5 (politist MAI Arad de 2 ani) : i se pare o idee chiar buna, pentru ca leaga oamenii mai bine, dar i-ar ajuta si pe politisti sa aiba un control mai bun asupra evenimentelor, pentru ca pot estima cati participanti sunt, in ce locatii, organizatorii. a spus ca ar folosi aplicatia si in scop de serviciu, dar si in afara 
+
+ - Review 6 (student CTI Bucuresti, an 2) : l-ar ajuta, pentru ca pandemia l-a derutat foarte mult, nestiind in ce orase se afla prietenii lui la anumite intervale de timp; adica era la Bucuresti si nu stia cine e in Bucuresti si se intorcea in Gorj si nu stia cine e acasa; l-ar ajuta sa-si contorizeze mai bine relatiile; a spus ca ramane de vazut daca ar mai folosi aplicatia dupa trecerea pandemiei, dar i-am explicat ca scopul aplicatiei nu e sa track-uiesti oamenii, ci sa petreci timp cu oamenii la event-uri placute tie; descoperi oameni, locuri, activitati
+
+ - Review 7 (avocat Bucuresti) : a spus ca mediul stresant de lucru cere relaxare periodica si e greu de planificat timpul liber, pentru ca in timpul saptamanii e ocupata cu munca, iar in weekend resimte oboseala si nu mai are energie sa planifice o activitate din fix week-endul ala; a spus ca daca ar fi o aplicatie de activitati, event-uri, banala si usor de folosit, ar incerca-o; ar vrea sa fie concerte, piese de teatru si festivaluri de mancare pe ea
+
+ - Review 8 (student doctorat Cambridge) : calatorind mult, ar vrea sa aiba event-uri cu obiceiuri locale sau activitati si mancare din locatiile respective; n-ar vrea sa fie in orasul X si sa nu afle in timp util ca a ratat o expozitie importanta sau un event care i-ar fi placut, dar nu a avut de unde sa afle usor de el; crede ca aplicatia ar avea succes mai ales pentru nomazi, nu neaparat pentru oameni care stau doar intr-un oras
+
+ - Review 9 (licean calificat la IOI) : monotonia din pandemie si lipsa petrecerilor l-a facut sa se concentreze pe pregatirea pentru lotul de informatica, dar nu asta e scopul vietii si ar vrea sa combine cu mai multe activitati recreative; spune ca publicul target cu care si-ar ocupa timpul, e deja prezent pe snapchat si instagram si nu stie daca ar fi pregatiti sa migreze tinerii pe o aplicatie noua de eventuri, dar crede ca are potential pentru ca "daca rezolvi o problema, oamenii vor veni sa o rezolve la tine"
+
+ - Review 10 (antreprenor Targu Jiu) : crede ca problema cea mai mare e sortarea persoanelor, adica ar vrea sa participe la event-uri cu oameni care gandesc ca el, sunt influenti si are ce pareri sa schimbe; adica sa filtram tipologiile oamenilor pe event-uri; daca s-ar duce prin platforma noastra la event-uri care par valuable, dar nu ar fi din punct de vedere al resursei umane, ar inceta sa foloseasca aplicatia, dar daca i-ar oferi un networking bun, ar incuraja-o 
