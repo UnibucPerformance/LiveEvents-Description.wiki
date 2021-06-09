@@ -30,10 +30,8 @@
 
  - Review 16 (*student Poli București*) : Dorința lui e să găsească ușor evenimente ca TedX sau Ted Talks, dar vrea să fie foarte bună secțiunea de review ca să știe dacă are ce învăța din eveniment sau nu. În același timp, crede că platforma ar trebui să fie cât mai simplă și intuitivă. 
 
- - Review 17 (*re-aplicant la sub-ofițeri*) : Spune că relațiile si evenimentele ar trebui să își urmeze cursul natural și să nu fie forțate artificial. S-ar pierde din farmec si am intra într-un fenomen nociv ca ”like-ul” creat de Facebook
+ - Review 17 (*re-aplicant la sub-ofițeri*) : Spune că relațiile si evenimentele ar trebui să-și urmeze cursul natural și să nu fie forțate artificial. S-ar pierde din farmec si am intra într-un fenomen nociv ca ”like-ul” creat de Facebook
  
- - Review 18 (*student UBB Cluj*) : Vrea ca studenția să îi fie cea mai frumoasă perioadă și ar încerca orice, atât timp cât ar fi un produs calitativ si gratuit. Spune ca ar terbui să fie și foarte răspândită si că nu ar vrea să fie un early adaptor. 
+ - Review 18 (*student UBB Cluj*) : Vrea ca studenția să îi fie cea mai frumoasă perioadă și ar încerca orice, atât timp cât ar fi un produs calitativ și gratuit. Spune ca ar trebui să fie și foarte răspândită si că nu ar vrea să fie un early adaptor. 
  
- - Review 19 (*gamer*) : Crede că e foarte greu să facem așa ceva, pentru că trebuie să acomodăm mentalitatea românilor prima dată. A confundat în prima instanță cu site-uri de cumpărat bilete online.
-
- - Review 20 (*barman*) : Nu e plătit pe consumație, ci lunar și nu l-ar avantaja ideea dacă ar avea mai multă muncă pe aceiași bani.   
+ - Review 19 (*gamer*) : Crede că e foarte greu să facem așa ceva, pentru că trebuie să acomodăm mentalitatea românilor prima dată. A confundat în prima instanță cu site-uri de cumpărat bilete online. 
