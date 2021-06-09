@@ -9,10 +9,13 @@
      - [BackEnd](https://github.com/UnibucPerformance/LiveEvents-Flask)
  - [x] Teste automate
    - Unit testing folosind [Flutter testing](https://flutter.dev/docs/testing)
+     - Testare Server funcțional 
      - Testare Add Events
+     - Testare Remove Events
      - Testare Get Friends
      - Testare Get User 
      - Testare Update location
+
 
     ```
     ➜  LiveEvents-Flutter git:(main) ✗ flutter test test/unit_testing.dart
