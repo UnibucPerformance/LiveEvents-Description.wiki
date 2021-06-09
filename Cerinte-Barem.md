@@ -26,5 +26,6 @@
     - Pentru rularea aplicației am folosit build tool-ul **flutter** (comandă: ```flutter run```).
  - [x] Refactoring (minim 1), code standards:
    - Pe backend am implementat [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html).
+   - Pe frontend am implementat [Effective Dart Style](https://dart.dev/guides/language/effective-dart/style)
  - [x] Design patterns:
     - Flutter MVC (*Model View Controller*)
