@@ -2,7 +2,7 @@
  - [x] Backlog creation:
    - [Backlog frontend](https://github.com/UnibucPerformance/LiveEvents-Flutter/projects/2)
    - [Backlog backend](https://github.com/UnibucPerformance/LiveEvents-Flask/projects/1)
- - [ ] [Design/arhitectură/UML](https://github.com/UnibucPerformance/LiveEvents-Description/wiki/UML-arhitecture)
+ - [x] [Design/arhitectură/UML](https://github.com/UnibucPerformance/LiveEvents-Description/wiki/UML-arhitecture)
  - [x] Source control: 
    - Proiectul se află în totalitate pe **Github** fiind împărțit în 2 repository-uri (din cadrul organizației [Unibuc Performance](https://github.com/UnibucPerformance)):
      - [FrontEnd](https://github.com/UnibucPerformance/LiveEvents-Flutter)
